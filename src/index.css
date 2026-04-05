@@ -1,0 +1,61 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg: #080806;
+  --amber: rgba(200, 150, 50, 1);
+  --amber-20: rgba(200, 150, 50, 0.20);
+  --amber-15: rgba(200, 150, 50, 0.15);
+  --amber-10: rgba(200, 150, 50, 0.10);
+  --amber-40: rgba(200, 150, 50, 0.40);
+  --amber-50: rgba(200, 150, 50, 0.50);
+  --text-primary: rgba(240, 225, 190, 0.90);
+  --text-secondary: rgba(200, 175, 120, 0.50);
+  --text-dim: rgba(200, 155, 60, 0.30);
+  --card-bg: rgba(20, 15, 5, 0.92);
+}
+
+html, body, #root {
+  width: 100%;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text-primary);
+  font-family: -apple-system, 'Helvetica Neue', sans-serif;
+  font-weight: 300;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 0; }
+
+/* Utility classes */
+.label {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--amber-40);
+}
+
+.pill-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 18px;
+  border-radius: 999px;
+  border: 1px solid var(--amber-20);
+  background: var(--amber-10);
+  color: rgba(220, 180, 80, 0.70);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.pill-btn:hover {
+  border-color: var(--amber-40);
+  background: var(--amber-20);
+}
