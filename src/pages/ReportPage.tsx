@@ -4,6 +4,7 @@ import { useMouse } from '../hooks/useMouse'
 import ScrollFrames from '../components/ScrollFrames'
 import PretextCanvas from '../components/PretextCanvas'
 import EyeCursor from '../components/EyeCursor'
+import AnalysisCards from '../components/AnalysisCards'
 
 function FrameI({ text }: { text: string }) {
   const { x, y } = useMouse()
@@ -42,10 +43,8 @@ export default function ReportPage() {
       {/* Frame I — 续写梦境 */}
       <FrameI text={dream.continuation} />
 
-      {/* Frame II placeholder — replaced in Task 14 */}
-      <div style={{ background: '#0a0806', height: '100%', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-        <p style={{ color: 'var(--text-secondary)', fontStyle: 'italic' }}>Frame II — 梦的解析 (coming)</p>
-      </div>
+      {/* Frame II — 梦的解析 */}
+      <AnalysisCards analysis={dream.analysis} />
 
       {/* Frame III placeholder — replaced in Task 15 */}
       <div style={{ background: '#080806', height: '100%', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
