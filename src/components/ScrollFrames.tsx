@@ -4,7 +4,7 @@ interface Props {
   children: ReactNode[]   // exactly 3 children, one per frame
 }
 
-const CHAPTER_LABELS = ['I · 续写梦境', 'II · 梦的解析', 'III · 梦的视频']
+const CHAPTER_LABELS = ['I · The Dream', 'II · Analysis', 'III · Vision']
 
 export default function ScrollFrames({ children }: Props) {
   const containerRef = useRef<HTMLDivElement>(null)

@@ -33,7 +33,7 @@ export default function ReportPage() {
       }}>
         <div className="label" style={{ letterSpacing: '0.25em' }}>MindEcho</div>
         <p style={{ color: 'var(--text-secondary)', fontStyle: 'italic', fontSize: 15 }}>
-          这段梦境生活在另一台设备里。
+          This dream lives on another device.
         </p>
       </div>
     )

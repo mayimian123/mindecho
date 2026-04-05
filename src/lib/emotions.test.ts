@@ -14,7 +14,7 @@ describe('emotions', () => {
   })
 
   it('returns Chinese label for each emotion', () => {
-    expect(emotionLabel('anxiety')).toBe('焦虑')
-    expect(emotionLabel('joy')).toBe('开心')
+    expect(emotionLabel('anxiety')).toBe('Anxiety')
+    expect(emotionLabel('joy')).toBe('Joy')
   })
 })

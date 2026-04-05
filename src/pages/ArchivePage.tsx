@@ -8,7 +8,7 @@ export default function ArchivePage() {
   return (
     <div style={{
       minHeight: '100vh',
-      padding: '32px 40px 48px',
+      padding: '88px 40px 48px',
       display: 'flex',
       flexDirection: 'column',
     }}>
@@ -23,7 +23,7 @@ export default function ArchivePage() {
           </div>
         </div>
         <Link to="/" className="pill-btn" style={{ textDecoration: 'none', fontSize: 11 }}>
-          记录新梦境 →
+          New Dream →
         </Link>
       </div>
 
@@ -33,10 +33,10 @@ export default function ArchivePage() {
           alignItems: 'center', justifyContent: 'center', gap: 16,
         }}>
           <p style={{ color: 'var(--text-secondary)', fontStyle: 'italic', fontSize: 15 }}>
-            还没有梦境记录。
+            No dreams recorded yet.
           </p>
           <Link to="/" className="pill-btn" style={{ textDecoration: 'none' }}>
-            记录第一个梦 →
+            Record your first dream →
           </Link>
         </div>
       ) : (

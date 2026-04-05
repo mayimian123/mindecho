@@ -11,13 +11,13 @@ const COLOR_MAP: Record<PrimaryEmotion, string> = {
 }
 
 const LABEL_MAP: Record<PrimaryEmotion, string> = {
-  wonder:  '好奇',
-  anxiety: '焦虑',
-  calm:    '平静',
-  joy:     '开心',
-  fear:    '恐惧',
-  longing: '思念',
-  other:   '其他',
+  wonder:  'Wonder',
+  anxiety: 'Anxiety',
+  calm:    'Calm',
+  joy:     'Joy',
+  fear:    'Fear',
+  longing: 'Longing',
+  other:   'Other',
 }
 
 export function emotionToColor(emotion: PrimaryEmotion | string): string {

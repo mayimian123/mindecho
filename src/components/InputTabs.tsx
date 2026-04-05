@@ -1,4 +1,4 @@
-const LABELS = ['梦境内容', 'Apple Watch 数据', '我的感想'] as const
+const LABELS = ['Dream', 'Watch Data', 'Thoughts'] as const
 
 interface Props {
   active: number

@@ -65,14 +65,14 @@ export default function DreamCard({ dream, onClose, x, y }: Props) {
           className="pill-btn"
           style={{ textDecoration: 'none', fontSize: 10 }}
         >
-          查看完整报告 →
+          View Full Report →
         </Link>
         <button
           onClick={onClose}
           className="pill-btn"
           style={{ fontSize: 10 }}
         >
-          关闭
+          Close
         </button>
       </div>
     </div>

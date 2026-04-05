@@ -1,13 +1,13 @@
 import { useState } from 'react'
-import { useNavigate, Link } from 'react-router-dom'
+import { useNavigate } from 'react-router-dom'
 import { analyzeDream, generateVideo } from '../api/dreamApi'
 import { saveDream } from '../lib/storage'
 import InputTabs from '../components/InputTabs'
 
 const PLACEHOLDERS = [
-  '描述你的梦境……每一个细节都值得记录',
-  '粘贴 Apple Watch 睡眠数据（CSV 格式）……',
-  '这个梦让你想到了什么……',
+  'Describe your dream… every detail matters',
+  'Paste Apple Watch sleep data (CSV format)…',
+  'What does this dream make you think about…',
 ]
 
 function generateId(): string {
@@ -31,7 +31,7 @@ export default function InputPage() {
 
   async function handleSubmit() {
     if (!values[0].trim()) {
-      setError('请先描述你的梦境')
+      setError('Please describe your dream first')
       return
     }
     setError('')
@@ -59,7 +59,7 @@ export default function InputPage() {
 
       navigate(`/report/${id}`)
     } catch {
-      setError('生成失败，请重试')
+      setError('Something went wrong, please try again')
       setLoading(false)
     }
   }
@@ -71,34 +71,25 @@ export default function InputPage() {
       flexDirection: 'column',
       alignItems: 'center',
       justifyContent: 'center',
-      padding: '40px 24px',
+      padding: '100px 24px 40px',
       background: 'radial-gradient(ellipse at 50% 0%, rgba(160,100,20,0.12) 0%, transparent 55%)',
       position: 'relative',
     }}>
-      {/* Archive link */}
-      <Link
-        to="/archive"
-        className="label"
-        style={{ position: 'absolute', top: 28, right: 28, textDecoration: 'none', letterSpacing: '0.18em' }}
-      >
-        Archive
-      </Link>
-
-      {/* Logo */}
-      <div className="label" style={{ marginBottom: 28, letterSpacing: '0.32em' }}>
-        MindEcho
-      </div>
-
       {/* Prompt */}
-      <h1 style={{
-        fontSize: 32,
-        fontWeight: 200,
-        fontStyle: 'italic',
-        color: 'rgba(240,215,165,0.85)',
-        textShadow: '0 2px 30px rgba(180,120,30,0.25)',
-        marginBottom: 8,
-        textAlign: 'center',
-      }}>
+      <h1
+        className="font-display"
+        style={{
+          fontSize: 'clamp(42px, 5.5vw, 68px)',
+          fontWeight: 500,
+          fontStyle: 'italic',
+          color: 'rgba(245,220,165,0.92)',
+          textShadow: '0 4px 40px rgba(180,120,30,0.35)',
+          marginBottom: 10,
+          textAlign: 'center',
+          letterSpacing: '-0.01em',
+          lineHeight: 1.1,
+        }}
+      >
         Tell me your dream
       </h1>
 

@@ -78,7 +78,7 @@ export default function VideoPlayer({ videoUrl, shareUrl, shareText }: Props) {
               background: 'rgba(200,150,50,0.7)',
               animation: 'pulse 1.2s ease-in-out infinite',
             }} />
-            <span style={{ fontSize: 11, color: 'var(--text-dim)', letterSpacing: '0.15em' }}>生成中…</span>
+            <span style={{ fontSize: 11, color: 'var(--text-dim)', letterSpacing: '0.15em' }}>Generating…</span>
           </div>
         )}
       </div>
@@ -92,7 +92,7 @@ export default function VideoPlayer({ videoUrl, shareUrl, shareText }: Props) {
             color: 'rgba(200,150,50,0.55)', fontSize: 22,
             letterSpacing: '0.05em',
           }}
-          aria-label={playing ? '暂停' : '播放'}
+          aria-label={playing ? 'Pause' : 'Play'}
         >
           {playing ? '⏸' : '▶'}
         </button>
@@ -117,7 +117,7 @@ export default function VideoPlayer({ videoUrl, shareUrl, shareText }: Props) {
             onClick={e => (e.target as HTMLInputElement).select()}
           />
           <button className="pill-btn" onClick={copyLink} style={{ fontSize: 10, padding: '4px 14px', flexShrink: 0 }}>
-            {copied ? '已复制 ✓' : '复制链接'}
+            {copied ? 'Copied ✓' : 'Copy Link'}
           </button>
         </div>
 

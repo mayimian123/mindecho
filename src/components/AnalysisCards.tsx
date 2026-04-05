@@ -35,7 +35,7 @@ export default function AnalysisCards({ analysis }: Props) {
       {/* Card 1 — 潜意识层面 */}
       <div style={cardStyle}>
         <div style={topLineStyle} />
-        <div className="label" style={{ marginBottom: 10 }}>潜意识层面</div>
+        <div className="label" style={{ marginBottom: 10 }}>Subconscious</div>
         <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
           {analysis.subconscious.items.map((item, i) => (
             <div key={i} style={{ display: 'flex', gap: 10, alignItems: 'baseline' }}>
@@ -59,7 +59,7 @@ export default function AnalysisCards({ analysis }: Props) {
       {/* Card 2 — 第二大脑 */}
       <div style={cardStyle}>
         <div style={topLineStyle} />
-        <div className="label" style={{ marginBottom: 10 }}>第二大脑</div>
+        <div className="label" style={{ marginBottom: 10 }}>Second Brain</div>
         <p style={{ fontSize: 14, fontStyle: 'italic', color: 'var(--text-primary)', lineHeight: 1.75 }}>
           {analysis.secondBrain}
         </p>
@@ -68,7 +68,7 @@ export default function AnalysisCards({ analysis }: Props) {
       {/* Card 3 — 健康层面 */}
       <div style={cardStyle}>
         <div style={topLineStyle} />
-        <div className="label" style={{ marginBottom: 14 }}>健康层面</div>
+        <div className="label" style={{ marginBottom: 14 }}>Health</div>
         <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
           {[
             { label: 'Deep Sleep', value: analysis.health.deepSleep },
@@ -94,7 +94,7 @@ export default function AnalysisCards({ analysis }: Props) {
               {analysis.health.score}
             </span>
             <span style={{ fontSize: 11, color: 'var(--text-dim)', letterSpacing: '0.1em' }}>
-              / 100 · 睡眠质量
+              / 100 · Sleep Quality
             </span>
           </div>
         </div>

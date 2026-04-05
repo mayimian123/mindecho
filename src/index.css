@@ -28,6 +28,10 @@ html, body, #root {
   -webkit-font-smoothing: antialiased;
 }
 
+.font-display {
+  font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+}
+
 /* Scrollbar */
 ::-webkit-scrollbar { width: 0; }
 
