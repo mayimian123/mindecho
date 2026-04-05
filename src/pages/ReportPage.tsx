@@ -5,6 +5,7 @@ import ScrollFrames from '../components/ScrollFrames'
 import PretextCanvas from '../components/PretextCanvas'
 import EyeCursor from '../components/EyeCursor'
 import AnalysisCards from '../components/AnalysisCards'
+import VideoPlayer from '../components/VideoPlayer'
 
 function FrameI({ text }: { text: string }) {
   const { x, y } = useMouse()
@@ -46,10 +47,12 @@ export default function ReportPage() {
       {/* Frame II — 梦的解析 */}
       <AnalysisCards analysis={dream.analysis} />
 
-      {/* Frame III placeholder — replaced in Task 15 */}
-      <div style={{ background: '#080806', height: '100%', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-        <p style={{ color: 'var(--text-secondary)', fontStyle: 'italic' }}>Frame III — 梦的视频 (coming)</p>
-      </div>
+      {/* Frame III — 梦的视频 */}
+      <VideoPlayer
+        videoUrl={dream.videoUrl}
+        shareUrl={`${window.location.origin}/report/${dream.id}`}
+        shareText={dream.shareText}
+      />
     </ScrollFrames>
   )
 }
